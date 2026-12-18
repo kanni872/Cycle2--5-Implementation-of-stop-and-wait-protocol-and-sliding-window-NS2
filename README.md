@@ -1,13 +1,17 @@
 # Cycle2- 5 -Implementation of stop and wait protocol -NS2-
 ## IMPLEMENTATION OF STOP AND WAIT PROTOCOL
+# Name : kanniappan p 
+# Reg No : 212223060112
+
 # AIM:
-## To implement Stop and Wait protocol using NS2 program.
+ To implement Stop and Wait protocol using NS2 program.
 
 # EQUIPMENTS REQUIRED:
-## 1.	PC with ubuntu operating system
-## 2.	NS2 Software
+ 1.	PC with ubuntu operating system
+ 2.	NS2 Software
 
 # ALGORITHM:
+```
 ## Step 1: Start the program.
 ## Step 2: Declare the global variables ns for creating a new simulator. Step 3: Open the network animator file in the write mode.
 ## Step 4: Open the trace file in the write mode. Step 5: Transfer the packets in network.
@@ -18,8 +22,9 @@
 ## Step 12: Define the plot window and finish procedure.
 ## Step 13: In the definition of the finish procedure declare the global variables. Step 14: Close the trace file and namfile and execute the network animation file. Step 15: At the particular time call the finish procedure.
 ## Step 16: Stop the program.
- 
+ ```
 # PROGRAM:
+```
 ## set ns [new Simulator]
 ## set namfile [open out.nam w]
 ## $ns namtrace-all $namfile proc finish {}
@@ -65,25 +70,11 @@
 ## $ns at 3.1 "$ns trace-annotate \"FTP stops\""
 ## $ns at 0.0 "$n0 label Sender"
 ## $ns at 0.0 "$n1 label Receiver"
-## $ns run
- 
+ $ns run
+ ```
 # OUTPUT:
 
-
-
-
-
-## MARK ALLOCATION	TOTAL MARKS	MARKS OBTAINED
-## PERFORMANCE	20	
-## OBSERVATION	20	
-## RECORD	20	
-## OUTPUT	20	
-## VIVA	20	
-## TOTAL	100	
-
-
-
-
+<img width="1022" height="655" alt="image" src="https://github.com/user-attachments/assets/5254ea32-a9e7-4bf7-afeb-97cc0d26519e" />
 
 ## RESULT:
-## Thus the Stop and Wait protocol is implemented using NS2 and the output is verified successfully.
+Thus, the Stop-and-Wait protocol was implemented using NS2, and the experiment was performed and verified successfully.
